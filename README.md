@@ -1,6 +1,6 @@
 # ¡Hola! Soy Alfredo Rosas Espinosa
 
-Ingeniero en Desarrollo y Gestión de Software en formación y Técnico Superior Universitario en TI (Área Desarrollo de Software Multiplataforma) por la Universidad Tecnológica del Centro de Veracruz.
+Ingeniero en Desarrollo y Gestión de Software y Técnico Superior Universitario en TI (Área Desarrollo de Software Multiplataforma) por la Universidad Tecnológica del Centro de Veracruz.
 
 Soy un desarrollador enfocado en crear soluciones digitales eficientes: páginas web, aplicaciones y herramientas que ayudan a negocios y personas a crecer.
 
