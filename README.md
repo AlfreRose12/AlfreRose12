@@ -163,21 +163,7 @@ Creo firmemente que el futuro del software no radica en picar código de forma m
         <a href="https://github.com/AlfreRose12/invitacion_mateo"><img src="https://img.shields.io/badge/Ver_en_GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="left">
-        💌 <a href="https://github.com/AlfreRose12/invitacion_freddy">Invitación Digital para Festejo Familiar</a>
-      </h3>
-      <p>Invitación digital interactiva con temática de Mazinger Z: animaciones, música de fondo, confirmación de asistencia y gestión de invitados.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/Finalizado-10B981?style=flat" />
-      </p>
-      <p>
-        <a href="https://github.com/AlfreRose12/invitacion_freddy"><img src="https://img.shields.io/badge/Ver_en_GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
-      </p>
-    </td>
-  </tr>
+      </tr>
 </table>
 
 ---
