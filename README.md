@@ -84,7 +84,7 @@ Creo firmemente que el futuro del software no radica en picar código de forma m
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
         <img src="https://img.shields.io/badge/AI-000000?style=flat" />
-        <img src="https://img.shields.io/badge/En_desarrollo-F59E0B?style=flat" />
+        <img src="https://img.shields.io/badge/Finalizado-10B981?style=flat" />
       </p>
       <p>
         <a href="https://github.com/AlfreRose12/RetiScan"><img src="https://img.shields.io/badge/Ver_en_GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
